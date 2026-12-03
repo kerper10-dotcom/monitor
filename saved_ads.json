@@ -245,7 +245,7 @@
     "url": "https://www.njuskalo.hr/nekretnine/zagreb-vrbani-stan-32m2-garazno-mjesto-17m2-oglas-48204244",
     "saved_price": 175000.0,
     "saved_date": "20.06.2026",
-    "status": "active"
+    "status": "gone"
   },
   {
     "id": 48465870,
@@ -853,7 +853,7 @@
     "url": "https://www.njuskalo.hr/nekretnine/samobor-bregana-74-m2-oglas-50399996",
     "saved_price": 164900.0,
     "saved_date": "11.08.2026",
-    "status": "active"
+    "status": "gone"
   },
   {
     "id": 50425342,
@@ -2491,9 +2491,9 @@
     "id": 51939780,
     "title": "Građevinsko zemljište, Murvica, 604 m2",
     "url": "https://www.njuskalo.hr/nekretnine/gradevinsko-zemljiste-murvica-604-m2-oglas-51939780",
-    "saved_price": 88000.0,
+    "saved_price": 87750.0,
     "saved_date": "20.10.2026",
-    "status": "gone"
+    "status": "active"
   },
   {
     "id": 51952079,
